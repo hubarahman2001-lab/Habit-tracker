@@ -160,3 +160,6 @@ dialog.sheet::backdrop{background:rgba(42,26,18,.5);backdrop-filter:blur(3px)}
   z-index:50;box-shadow:0 12px 30px -8px rgba(0,0,0,.5);animation:up .3s}
 
 @media(min-width:460px){body{padding-bottom:40px}.fab{right:calc(50% - 230px + 20px)}}
+
+/* no visible scroll bars (scrolling still works) */
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
