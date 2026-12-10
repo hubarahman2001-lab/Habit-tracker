@@ -1,3 +1,5 @@
+**Live:** https://hubarahman2001-lab.github.io/habit-tracker/
+
 # Streaks 🔥
 
 A simple, pretty habit tracker that lives on your phone. Pick a few small
