@@ -1,4 +1,4 @@
-**Live:** https://hubarahman2001-lab.github.io/habit-tracker/
+**Live:** https://hubarahman2001-lab.github.io/Habit-tracker/
 
 # Streaks 🔥
 
